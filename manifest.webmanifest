@@ -1,0 +1,9 @@
+{
+  "name": "Jamaica Constitution",
+  "short_name": "Jamaica Constitution",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f5ee",
+  "theme_color": "#073b2d",
+  "description": "An independent educational reference to Jamaica's Constitution."
+}

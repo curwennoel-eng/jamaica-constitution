@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#073b2d">
+<meta name="description" content="A public educational reference to Jamaica's Constitution.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Jamaica Constitution</title>
+<style>
+:root{--green:#073b2d;--green2:#0d5942;--gold:#e4b84b;--cream:#f7f5ee;--ink:#18231f;--muted:#65716b;--line:#e5e8e2;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(135deg,var(--green),#0c5a40);color:white;padding:24px 18px 20px;border-radius:0 0 24px 24px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px}.flag{font-size:22px}h1{font-size:25px;line-height:1.1;margin:16px 0 7px}header p{margin:0;color:#d8e8df;font-size:13px}
+main{max-width:760px;margin:auto;padding:16px 14px 96px}.notice{background:#fff7df;border:1px solid #f0d58b;border-radius:13px;padding:12px 13px;font-size:12px;color:#5d4b1e;margin:14px 0}
+.search{display:flex;gap:8px;margin:16px 0}.search input{flex:1;min-width:0;padding:14px;border:1px solid var(--line);border-radius:12px;font:inherit;background:white}
+button,.btn{border:0;border-radius:12px;background:var(--green);color:white;padding:12px 14px;font:600 14px system-ui;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+button.secondary,.btn.secondary{background:#e8eee9;color:var(--green)}button.gold{background:var(--gold);color:#2c281b}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile,.card{background:white;border:1px solid var(--line);border-radius:15px;padding:15px}.tile{min-height:108px;text-align:left;color:var(--ink);display:block}.tile .ico{font-size:23px}.tile b{display:block;margin:7px 0 2px}.tile small,.muted{color:var(--muted);font-size:12px}
+h2{font-size:19px;margin:22px 0 10px}h3{font-size:15px;margin:0 0 5px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.stack{display:grid;gap:9px}.item{background:white;border:1px solid var(--line);border-radius:13px;padding:13px;text-align:left;color:var(--ink);width:100%}.item p{margin:5px 0 0;color:var(--muted);font-size:12px}
+.tag{font-size:10px;text-transform:uppercase;letter-spacing:.07em;color:#66746b;font-weight:700}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:4}
+.bottom button{background:transparent;color:#65716b;display:grid;gap:2px;padding:5px 10px;font-size:10px}.bottom button.active{color:var(--green)}.bottom span{font-size:19px}
+.hidden{display:none!important}.detail{background:white;border:1px solid var(--line);border-radius:15px;padding:16px}.detail p{margin:7px 0}.detail .law{background:#f2f5f1;border-left:3px solid var(--green2);padding:11px;border-radius:7px;font-family:Georgia,serif}
+textarea{width:100%;min-height:105px;padding:12px;border:1px solid var(--line);border-radius:12px;font:inherit}input,select{font:inherit}
+footer{font-size:11px;color:var(--muted);text-align:center;padding:24px 5px}
+a{color:var(--green2)}.pill{background:#e8eee9;border-radius:20px;padding:4px 9px;font-size:11px;color:var(--green)}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><div class="flag">🇯🇲 <span style="font-size:12px;letter-spacing:.08em">PUBLIC LEGAL REFERENCE</span></div><span class="pill">OFFLINE READY</span></div>
+ <h1>Jamaica Constitution</h1>
+ <p>Know the supreme law. Understand your rights. Find the source.</p>
+</header>
+<main>
+<section id="home">
+ <div class="notice"><b>Important legal notice.</b> This is an independent educational app, not a Government of Jamaica service or legal advice. The bundled learning material is not a substitute for the complete current law. The official consolidated text linked here is updated to 2024; check later Acts and Gazette notices before relying on it.</div>
+ <div class="search"><input id="globalSearch" placeholder="Search rights, chapters or section numbers…" aria-label="Search"><button onclick="searchNow()">Search</button></div>
+ <div class="grid">
+  <button class="tile" onclick="showTab('browse')"><span class="ico">📖</span><b>Read Constitution</b><small>Browse chapters and sections</small></button>
+  <button class="tile" onclick="showTab('rights')"><span class="ico">⚖️</span><b>Know Your Rights</b><small>Plain-language learning guides</small></button>
+  <button class="tile" onclick="showTab('saved')"><span class="ico">🔖</span><b>Bookmarks & Notes</b><small>Keep useful references</small></button>
+  <button class="tile" onclick="showTab('ask')"><span class="ico">💬</span><b>Ask AI</b><small>Prepare a question for an AI assistant</small></button>
+ </div>
+ <h2>Official full Constitution</h2>
+ <div class="card">
+  <div class="row"><b>Consolidated text updated to 2024</b><span class="pill">PDF</span></div>
+  <p class="muted">The complete official-hosted document is available from the Ministry of Legal and Constitutional Affairs. Open it while online and download it to your phone for offline PDF reading.</p>
+  <a class="btn" style="width:100%" href="https://roadtorepublic.mlca.gov.jm/wp-content/uploads/2025/02/The-Jamaica-Constitution-Order-in-Council-1962-updated-to-2024-clean-v-2024.pdf" target="_blank" rel="noopener">Open official Constitution PDF ↗</a>
+  <p class="muted">Source: Ministry of Legal and Constitutional Affairs. This app does not claim that the 2024 text includes any later amendments.</p>
+ </div>
+ <h2>Explore the Constitution</h2><div id="homeChapters" class="stack"></div>
+</section>
+<section id="browse" class="hidden">
+ <h2>Browse chapters</h2><p class="muted">Select a chapter to see its subject and section references. Use the official PDF for the full legal wording.</p>
+ <div id="chapterList" class="stack"></div>
+ <div id="chapterDetail" class="detail hidden"></div>
+</section>
+<section id="rights" class="hidden">
+ <h2>Fundamental rights & freedoms</h2>
+ <p class="muted">These are introductory learning notes, not a complete statement of the law. The Constitution's Chapter III is the primary source.</p>
+ <div id="rightsList" class="stack"></div>
+</section>
+<section id="saved" class="hidden">
+ <h2>Your saved references</h2><p class="muted">Bookmarks and notes stay in this browser on this phone.</p>
+ <div id="savedList" class="stack"></div>
+</section>
+<section id="ask" class="hidden">
+ <h2>Ask about the Constitution</h2>
+ <div class="notice">AI requires an internet connection. This starter version prepares a question for ChatGPT; it does not contain a private AI server or an API key. Never enter confidential personal information.</div>
+ <label for="question"><b>Your question</b></label>
+ <textarea id="question" placeholder="Example: What does section 13 say about fundamental rights?"></textarea>
+ <p class="muted">The assistant should quote or identify the relevant section, distinguish law from explanation, and flag uncertainty.</p>
+ <button class="gold" style="width:100%" onclick="askAI()">Prepare question for AI ↗</button>
+ <p class="muted">The AI response is not legal advice. Verify every answer against the Constitution and a qualified Jamaican attorney where necessary.</p>
+</section>
+<section id="results" class="hidden"><h2>Search results</h2><div id="resultList" class="stack"></div></section>
+<footer>Jamaica Constitution • Independent educational project • Not affiliated with the Government of Jamaica</footer>
+</main>
+<nav class="bottom">
+ <button class="active" data-tab="home" onclick="showTab('home')"><span>⌂</span>Home</button>
+ <button data-tab="browse" onclick="showTab('browse')"><span>▤</span>Browse</button>
+ <button data-tab="rights" onclick="showTab('rights')"><span>⚖</span>Rights</button>
+ <button data-tab="saved" onclick="showTab('saved')"><span>☆</span>Saved</button>
+ <button data-tab="ask" onclick="showTab('ask')"><span>✧</span>Ask AI</button>
+</nav>
+<script>
+const chapters=[
+{n:"I",name:"Preliminary",range:"Sections 1–2",desc:"Definitions and the effect and supremacy of the Constitution."},
+{n:"II",name:"Citizenship",range:"Sections 3–12",desc:"Acquisition of Jamaican citizenship, registration, descent and related matters."},
+{n:"III",name:"Charter of Fundamental Rights and Freedoms",range:"Sections 13–26",desc:"Fundamental rights, protections, limitations and applications for redress."},
+{n:"IV",name:"The Governor-General",range:"Sections 27–33",desc:"The office, functions and related arrangements for the Governor-General."},
+{n:"V",name:"Parliament",range:"Sections 34–67",desc:"The Senate, House of Representatives, law-making, elections and parliamentary procedure."},
+{n:"VI",name:"Executive Powers",range:"Sections 68–96",desc:"Executive authority, Cabinet, Ministers and related offices."},
+{n:"VII",name:"The Judicature",range:"Sections 97–113",desc:"The Supreme Court, Court of Appeal and Judicial Service Commission."},
+{n:"VIII",name:"Finance",range:"Sections 114–122",desc:"Public funds, expenditure, public debt and the Auditor-General."},
+{n:"IX",name:"The Public Service",range:"Sections 123–134",desc:"Public service, police service and pensions."},
+{n:"X",name:"Miscellaneous",range:"Sections 135–138",desc:"Powers and procedures of commissions, resignations and reappointments."}
+];
+const rights=[
+{title:"Fundamental rights and freedoms",ref:"Section 13",desc:"The Charter sets out protected rights and freedoms and the framework for how they apply. Read the full section, including its qualifications and limitations."},
+{title:"Freedom of the person",ref:"Section 14",desc:"Addresses protection of personal liberty. The precise legal rules and permitted exceptions must be read in the full section."},
+{title:"Property rights",ref:"Section 15",desc:"Provides constitutional protection relating to property, subject to the terms and exceptions in the text."},
+{title:"Due process",ref:"Section 16",desc:"Addresses protection of rights to due process in legal proceedings. The detailed guarantees depend on the circumstances and wording."},
+{title:"Freedom of religion",ref:"Section 17",desc:"Addresses freedom of religion and belief, subject to the constitutional text."},
+{title:"Status of marriage",ref:"Section 18",desc:"Contains constitutional provisions concerning the status of marriage."},
+{title:"Application for redress",ref:"Section 19",desc:"Provides a route to seek constitutional redress in the Supreme Court where the relevant requirements are met."},
+{title:"Interpretation",ref:"Section 20",desc:"Contains interpretation provisions relevant to the Charter."}
+];
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function chapterCard(c){return `<button class="item" onclick="openChapter('${c.n}')"><div class="row"><b>Chapter ${c.n}: ${esc(c.name)}</b><span class="pill">${c.range}</span></div><p>${esc(c.desc)}</p></button>`}
+document.getElementById('chapterList').innerHTML=chapters.map(chapterCard).join('');
+document.getElementById('homeChapters').innerHTML=chapters.slice(0,4).map(chapterCard).join('');
+document.getElementById('rightsList').innerHTML=rights.map((r,i)=>`<div class="item"><div class="row"><b>${esc(r.title)}</b><span class="pill">${r.ref}</span></div><p>${esc(r.desc)}</p><div class="row" style="margin-top:10px"><button class="secondary" onclick="saveRef('${esc(r.ref)}','${esc(r.title)}')">☆ Save</button><a href="https://roadtorepublic.mlca.gov.jm/wp-content/uploads/2025/02/The-Jamaica-Constitution-Order-in-Council-1962-updated-to-2024-clean-v-2024.pdf" target="_blank" rel="noopener" class="muted">Read source ↗</a></div></div>`).join('');
+function showTab(id){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));window.scrollTo(0,0);if(id==='saved')renderSaved();}
+function openChapter(n){let c=chapters.find(x=>x.n===n);let d=document.getElementById('chapterDetail');d.classList.remove('hidden');d.innerHTML=`<div class="tag">Chapter ${c.n}</div><h2>${esc(c.name)}</h2><p><b>${c.range}</b></p><p>${esc(c.desc)}</p><p class="muted">The chapter list is a navigation aid. For exact wording, subsections, exceptions and schedules, consult the official full text.</p><a class="btn" href="https://roadtorepublic.mlca.gov.jm/wp-content/uploads/2025/02/The-Jamaica-Constitution-Order-in-Council-1962-updated-to-2024-clean-v-2024.pdf" target="_blank" rel="noopener">Open full Constitution ↗</a><button class="secondary" style="margin-top:10px" onclick="saveRef('Chapter ${c.n}','${esc(c.name)}')">☆ Bookmark chapter</button>`;d.scrollIntoView({behavior:'smooth'});}
+function saveRef(ref,title){let a=JSON.parse(localStorage.getItem('jmConstitutionSaved')||'[]');if(!a.some(x=>x.ref===ref))a.push({ref,title,note:''});localStorage.setItem('jmConstitutionSaved',JSON.stringify(a));alert('Saved on this phone.');}
+function renderSaved(){let a=JSON.parse(localStorage.getItem('jmConstitutionSaved')||'[]');document.getElementById('savedList').innerHTML=a.length?a.map((x,i)=>`<div class="item"><b>${esc(x.title)}</b><p>${esc(x.ref)}</p><textarea placeholder="Add your private note…" onchange="updateNote(${i},this.value)">${esc(x.note||'')}</textarea><button class="secondary" style="margin-top:8px" onclick="removeSaved(${i})">Remove</button></div>`).join(''):'<div class="card muted">No bookmarks yet. Save a chapter or right to see it here.</div>';}
+function updateNote(i,n){let a=JSON.parse(localStorage.getItem('jmConstitutionSaved')||'[]');a[i].note=n;localStorage.setItem('jmConstitutionSaved',JSON.stringify(a));}
+function removeSaved(i){let a=JSON.parse(localStorage.getItem('jmConstitutionSaved')||'[]');a.splice(i,1);localStorage.setItem('jmConstitutionSaved',JSON.stringify(a));renderSaved();}
+function searchNow(){let q=document.getElementById('globalSearch').value.trim().toLowerCase();if(!q)return;let found=[];chapters.forEach(c=>{if((c.name+' '+c.desc+' '+c.range+' chapter '+c.n).toLowerCase().includes(q))found.push({title:'Chapter '+c.n+': '+c.name,ref:c.range,desc:c.desc,action:`openChapter('${c.n}')`})});rights.forEach(r=>{if((r.title+' '+r.ref+' '+r.desc).toLowerCase().includes(q))found.push({title:r.title,ref:r.ref,desc:r.desc,action:`showTab('rights')`})});document.getElementById('resultList').innerHTML=found.length?found.map(x=>`<button class="item" onclick="${x.action}"><b>${esc(x.title)}</b><p>${esc(x.ref)} · ${esc(x.desc)}</p></button>`).join(''):'<div class="card muted">No match in the built-in chapter and learning index. Search the official PDF for the complete text.</div>';showTab('results');}
+function askAI(){let q=document.getElementById('question').value.trim();if(!q){alert('Enter a question first.');return;}let prompt='I am asking about the Constitution of Jamaica. Answer for general public education. Identify the relevant chapter and section, distinguish exact constitutional wording from your plain-language explanation, explain any limitations or exceptions, and cite an official source. If you cannot verify the current law, say so. Do not present this as legal advice. Question: '+q+' The official consolidated Constitution PDF updated to 2024 is at https://roadtorepublic.mlca.gov.jm/wp-content/uploads/2025/02/The-Jamaica-Constitution-Order-in-Council-1962-updated-to-2024-clean-v-2024.pdf';window.open('https://chatgpt.com/?q='+encodeURIComponent(prompt),'_blank','noopener');}
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+</script>
+</body></html>
